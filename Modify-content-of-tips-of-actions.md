@@ -7,7 +7,7 @@
 |%s|your selection|may be anything|
 |%g|activate status of tab|Foreground, Background|
 |%t|position of tab|Left, Right, Last, etc|
-|$e|name of search engine|depends on the engine you select |
+|%e|name of search engine|depends on the engine you select |
 |%d|name of download directory|it is among the first row of option-page/download |
 |%y|type of action|Text, Link, Image (depends on your selection)|
 |\n|new line||
