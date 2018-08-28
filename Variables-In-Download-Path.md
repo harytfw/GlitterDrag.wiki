@@ -56,7 +56,7 @@ When the type returned by this function is `string`, its value is the value of `
 
 When the returned type is `object`, it is passed directly to `browser.downloads.download()` as a parameter.
 
-You can refer to the introduction of the browser.downloads.download parameter in this [MDN documentation] (https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/downloads/download)
+You can refer to the introduction of the browser.downloads.download parameter in this [MDN documentation](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/downloads/download)
 
 For example, I want the download path to be "domain name/file name".
 Then the code can be written like this (of course you can also use the es6 template string syntax)
