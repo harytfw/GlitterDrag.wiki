@@ -17,6 +17,6 @@ If the selection can be recognized as URL, the following placeholders will be av
 
 _%s_, _%x_, _%o_, _%d_, _%h_, _%p_ will be encoded  with `encodeURIComponent()`
 
-You can access the unescaped data such as  _%H_.  the rule is that using the uppercase instead of lowewrcase in placeholder. 
+You can access the unescaped data such as  _%H_.  the rule is that using the uppercase instead of lowercase in placeholder. 
 
 For example, %S, %X, %O, %D, %H, %P
